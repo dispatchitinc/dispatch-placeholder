@@ -1,0 +1,7 @@
+{
+  "name": "dispatch/placeholder",
+  "description": "Reserved namespace for DispatchIt, Inc.",
+  "type": "library",
+  "license": "MIT",
+  "version": "0.0.1"
+}
